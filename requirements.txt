@@ -1,0 +1,2 @@
+pywin32>=300; platform_system=='Windows'
+docx2pdf>=0.1.8
